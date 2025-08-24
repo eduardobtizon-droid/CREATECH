@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instituto de Ingeniería CREATECH</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header { background: #1a237e; color: white; padding: 20px; text-align: center; }
+    nav { background: #3949ab; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 30px; max-width: 900px; margin: auto; }
+    h2 { color: #1a237e; }
+    footer { background: #1a237e; color: white; text-align: center; padding: 15px; margin-top: 20px; }
+    .objetivos { display: flex; justify-content: space-between; flex-wrap: wrap; }
+    .objetivos div { width: 45%; margin: 10px 0; background: #f5f5f5; padding: 15px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Instituto de Ingeniería CREATECH</h1>
+    <p>Formación, investigación e innovación para el futuro</p>
+  </header>
+  <nav>
+    <a href="#descripcion">Descripción</a>
+    <a href="#justificacion">Justificación</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#desarrollo">Desarrollo</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="descripcion">
+    <h2>Descripción del Proyecto</h2>
+    <p>Este proyecto propone la creación del Instituto de Ingeniería CREATECH, orientado a la formación de profesionales, investigación aplicada e innovación tecnológica. 
+    Inicialmente funcionará en modalidad virtual, con proyección a 5 años para abrir modalidades presencial e híbrida.</p>
+  </section>
+
+  <section id="justificacion">
+    <h2>Justificación</h2>
+    <p>La evolución tecnológica, globalización y necesidad de soluciones sostenibles requieren ingenieros multidisciplinarios, críticos y éticos. 
+    CREATECH cierra la brecha academia-industria y aporta al desarrollo socioeconómico.</p>
+  </section>
+
+  <section id="objetivos">
+    <h2>Objetivos</h2>
+    <div class="objetivos">
+      <div>
+        <h3>Directos</h3>
+        <ul>
+          <li>Formar profesionales de calidad</li>
+          <li>Generar conocimiento e investigación</li>
+          <li>Vinculación con la industria</li>
+          <li>Fomentar emprendimiento e innovación</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Indirectos</h3>
+        <ul>
+          <li>Impulsar desarrollo económico y social</li>
+          <li>Mejorar calidad de vida</li>
+          <li>Fortalecer ecosistema de innovación</li>
+          <li>Posicionamiento nacional e internacional</li>
+          <li>Contribuir a la sostenibilidad</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="desarrollo">
+    <h2>Desarrollo del Proyecto</h2>
+    <h3>Organización Académica</h3>
+    <p>Semestres, créditos, formación general y especializada, prácticas en empresas.</p>
+    <h3>Gobierno Institucional</h3>
+    <p>Director General, Jefe Académico y Administrador.</p>
+    <h3>Infraestructura y Recursos</h3>
+    <p>Biblioteca, laboratorios, aulas, alineación con el sector productivo.</p>
+    <h3>Autorizaciones y Calidad</h3>
+    <p>Resolución ministerial, planes de estudio, presupuesto, licenciamiento y CBC.</p>
+  </section>
+
+  <footer id="contacto">
+    <p>© 2025 Instituto CREATECH - Contacto: info@createch.edu</p>
+  </footer>
+</body>
+</html>
